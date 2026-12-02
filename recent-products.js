@@ -1,6 +1,42 @@
 /* Recent products copied from Wonpyeong on 2026-11-08. Original addedAt dates retained. */
 (() => {
   const incoming = [
+{
+  "country": "cn",
+  "item": {
+    "name": "밀크 쫀득 대추아몬드 300g",
+    "zh": "牛奶夹心杏仁红枣 300克",
+    "vi": "Táo đỏ kẹp hạnh nhân và kẹo sữa dẻo 300g",
+    "th": "พุทราจีนสอดไส้อัลมอนด์และขนมนมหนึบ 300 กรัม",
+    "price": null,
+    "img": "img/new-20261202/cn-26658.webp",
+    "addedAt": "2026-12-02T12:00:00+09:00"
+  }
+},
+{
+  "country": "cn",
+  "item": {
+    "name": "라오제커우 해바라기씨 대립향 235g",
+    "zh": "老街口 大粒香葵瓜子 235克",
+    "vi": "Hạt hướng dương hạt lớn thơm Lao Jie Kou 235g",
+    "th": "เมล็ดทานตะวันเมล็ดใหญ่รสหอม Lao Jie Kou 235 กรัม",
+    "price": null,
+    "img": "img/new-20261202/cn-26659.webp",
+    "addedAt": "2026-12-02T12:00:00+09:00"
+  }
+},
+{
+  "country": "cn",
+  "item": {
+    "name": "라오제커우 해바라기씨 원맛 235g",
+    "zh": "老街口 原味瓜子 235克",
+    "vi": "Hạt hướng dương vị nguyên bản Lao Jie Kou 235g",
+    "th": "เมล็ดทานตะวันรสดั้งเดิม Lao Jie Kou 235 กรัม",
+    "price": null,
+    "img": "img/new-20261202/cn-26660.webp",
+    "addedAt": "2026-12-02T12:00:00+09:00"
+  }
+},
   {
     "country": "cn",
     "item": {
