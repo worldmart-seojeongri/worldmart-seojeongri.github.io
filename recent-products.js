@@ -4,7 +4,7 @@
 {
   "country": "cn",
   "item": {
-    "name": "건새우 150g",
+    "name": "샤화 150g",
     "zh": "虾米 150克",
     "vi": "Tôm khô 150g",
     "th": "กุ้งแห้ง 150 กรัม",
@@ -52,10 +52,10 @@
 {
   "country": "cn",
   "item": {
-    "name": "동북 흑목이버섯",
-    "zh": "东北黑木耳",
-    "vi": "Nấm mèo đen Đông Bắc",
-    "th": "เห็ดหูหนูดำตงเป่ย",
+    "name": "뚱리 (언배)",
+    "zh": "冻梨",
+    "vi": "Lê đông lạnh",
+    "th": "ลูกแพร์แช่แข็ง",
     "price": null,
     "img": "img/from-wonpyeong/cn-new-25792.jpg",
     "addedAt": "2026-11-21T13:31:00+09:00"
